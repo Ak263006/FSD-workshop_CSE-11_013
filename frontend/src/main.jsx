@@ -1,15 +1,17 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
-import Api from './components/Api.jsx'
+import App from "./App.jsx"
+// import Api from './components/Api.jsx'
 // import Home from './components/Home.jsx'
 // import Aboutus from './components/Aboutus.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    {/* <Home/>
-    <App /> */}
+     
+    <App />
     {/* <Aboutus/> */}
-    <Api/>
+    {/* <Api/> */}
+
   </StrictMode>,
 )
